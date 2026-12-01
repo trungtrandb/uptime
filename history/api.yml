@@ -1,7 +1,7 @@
 url: https://api.trungtq.site/auth/test
-status: down
-code: 500
-responseTime: 335
-lastUpdated: 2026-11-30T12:15:25.225Z
+status: up
+code: 200
+responseTime: 714
+lastUpdated: 2026-12-01T02:37:24.189Z
 startTime: 2025-04-09T10:49:49.724Z
 generator: Upptime <https://github.com/upptime/upptime>
